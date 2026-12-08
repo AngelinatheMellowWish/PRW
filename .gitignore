@@ -1,0 +1,15 @@
+build/
+out/
+dist/
+.omo/
+.vs/
+*.user
+# Sound resources are not tracked; run scripts/fetch-soundfonts.ps1.
+Assets/soundfonts/*
+!Assets/soundfonts/catalog.json
+资料.txt
+PRW-成品差距清单.md
+QQ20261203-004442.png
+QQ20261205-204740.png
+QQ20261205-204819.png
+QQ20261206-004806.png

@@ -1,0 +1,11 @@
+<global>
+ampeg_attack=0.005
+ampeg_release=0.2
+
+<region>
+sample=tone.wav
+pitch_keycenter=60
+lokey=0
+hikey=127
+lovel=0
+hivel=127

@@ -1,0 +1,358 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "id": "init",
+      "name": "Init",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {}
+    },
+    {
+      "id": "warm-pad",
+      "name": "Warm Pad",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {
+        "ampAttack": 0.9,
+        "ampDecay": 1.8,
+        "ampSustain": 85.0,
+        "ampRelease": 3.0,
+        "filterFreq": 80.0,
+        "filterResonance": 20.0,
+        "filterAttack": 1.2,
+        "filterRelease": 3.0,
+        "filterAmount": 0.4,
+        "level1": 78.0,
+        "level2": 55.0,
+        "detune2": 12.0,
+        "spread2": 0.6,
+        "reverbMix": 0.35,
+        "masterLevel": -5.0
+      }
+    },
+    {
+      "id": "bright-lead",
+      "name": "Bright Lead",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {
+        "ampAttack": 0.01,
+        "ampDecay": 0.4,
+        "ampSustain": 100.0,
+        "ampRelease": 0.25,
+        "filterFreq": 118.0,
+        "filterResonance": 28.0,
+        "filterAmount": 0.55,
+        "level1": 90.0,
+        "level2": 48.0,
+        "detune2": 8.0,
+        "masterLevel": -6.0
+      }
+    },
+    {
+      "id": "sub-bass",
+      "name": "Sub Bass",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {
+        "ampAttack": 0.005,
+        "ampDecay": 0.5,
+        "ampSustain": 100.0,
+        "ampRelease": 0.2,
+        "filterFreq": 48.0,
+        "filterResonance": 12.0,
+        "filterAmount": 0.3,
+        "level1": 100.0,
+        "level2": 0.0,
+        "level3": 0.0,
+        "level4": 0.0,
+        "masterLevel": -3.0
+      }
+    },
+    {
+      "id": "pluck",
+      "name": "Pluck",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {
+        "ampAttack": 0.001,
+        "ampDecay": 0.2,
+        "ampSustain": 0.0,
+        "ampRelease": 0.2,
+        "filterFreq": 100.0,
+        "filterResonance": 20.0,
+        "filterDecay": 0.2,
+        "filterSustain": 0.0,
+        "filterRelease": 0.2,
+        "level1": 95.0,
+        "level2": 60.0,
+        "detune2": 7.0,
+        "reverbMix": 0.25,
+        "masterLevel": -6.0
+      }
+    },
+    {
+      "id": "sweep-pad",
+      "name": "Sweep Pad",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {
+        "ampAttack": 1.5,
+        "ampDecay": 2.5,
+        "ampSustain": 75.0,
+        "ampRelease": 4.0,
+        "filterFreq": 42.0,
+        "filterResonance": 30.0,
+        "filterAttack": 2.0,
+        "filterRelease": 4.0,
+        "filterAmount": 0.6,
+        "level1": 70.0,
+        "level2": 62.0,
+        "detune2": 18.0,
+        "spread2": 0.8,
+        "reverbMix": 0.5,
+        "masterLevel": -7.0
+      }
+    },
+    {
+      "id": "soft-keys",
+      "name": "Soft Keys",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {
+        "ampAttack": 0.02,
+        "ampDecay": 0.8,
+        "ampSustain": 70.0,
+        "ampRelease": 0.8,
+        "filterFreq": 92.0,
+        "filterResonance": 10.0,
+        "filterAmount": 0.25,
+        "level1": 85.0,
+        "level2": 35.0,
+        "reverbMix": 0.2,
+        "masterLevel": -6.0
+      }
+    },
+    {
+      "id": "hollow-lead",
+      "name": "Hollow Lead",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {
+        "ampAttack": 0.02,
+        "ampDecay": 0.6,
+        "ampSustain": 95.0,
+        "ampRelease": 0.4,
+        "filterFreq": 105.0,
+        "filterResonance": 45.0,
+        "filterAmount": 0.5,
+        "level1": 70.0,
+        "level2": 70.0,
+        "detune2": 24.0,
+        "spread2": 0.4,
+        "masterLevel": -6.0
+      }
+    },
+    {
+      "id": "noise-sweep",
+      "name": "Noise Sweep",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {
+        "ampAttack": 0.4,
+        "ampDecay": 1.2,
+        "ampSustain": 40.0,
+        "ampRelease": 1.5,
+        "filterFreq": 110.0,
+        "filterResonance": 55.0,
+        "filterAttack": 1.8,
+        "filterRelease": 2.0,
+        "filterAmount": 0.8,
+        "level1": 60.0,
+        "level2": 50.0,
+        "detune2": 36.0,
+        "spread2": 1.0,
+        "reverbMix": 0.55,
+        "masterLevel": -8.0
+      }
+    },
+    {
+      "id": "analog-bass",
+      "name": "Analog Bass",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {}
+    },
+    {
+      "id": "deep-bass",
+      "name": "Deep Bass",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {}
+    },
+    {
+      "id": "fm-bass",
+      "name": "FM Bass",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {}
+    },
+    {
+      "id": "pluck-bass",
+      "name": "Pluck Bass",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {}
+    },
+    {
+      "id": "saw-lead",
+      "name": "Saw Lead",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {}
+    },
+    {
+      "id": "square-lead",
+      "name": "Square Lead",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {}
+    },
+    {
+      "id": "soft-lead",
+      "name": "Soft Lead",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {}
+    },
+    {
+      "id": "sync-lead",
+      "name": "Sync Lead",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {}
+    },
+    {
+      "id": "bright-keys",
+      "name": "Bright Keys",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {}
+    },
+    {
+      "id": "bell-keys",
+      "name": "Bell Keys",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {}
+    },
+    {
+      "id": "glass-keys",
+      "name": "Glass Keys",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {}
+    },
+    {
+      "id": "wide-pad",
+      "name": "Wide Pad",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {}
+    },
+    {
+      "id": "choir-pad",
+      "name": "Choir Pad",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {}
+    },
+    {
+      "id": "dark-pad",
+      "name": "Dark Pad",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {}
+    },
+    {
+      "id": "air-pad",
+      "name": "Air Pad",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {}
+    },
+    {
+      "id": "riser-fx",
+      "name": "Riser FX",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {}
+    },
+    {
+      "id": "noise-fx",
+      "name": "Noise FX",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {}
+    },
+    {
+      "id": "sweep-fx",
+      "name": "Sweep FX",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {}
+    },
+    {
+      "id": "percussive-pluck",
+      "name": "Percussive Pluck",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {}
+    },
+    {
+      "id": "sub-pluck",
+      "name": "Sub Pluck",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {}
+    },
+    {
+      "id": "detuned-stab",
+      "name": "Detuned Stab",
+      "family": "Synth",
+      "license": "CC0-1.0",
+      "author": "PRW",
+      "parameters": {}
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "examples": [
+    {
+      "file": "winter.mid",
+      "title": "The Four Seasons - Winter (L'inverno)",
+      "composer": "Antonio Vivaldi",
+      "work": "The Four Seasons, Op. 8 No. 4, RV 297",
+      "movement": "I. Allegro non molto (complete)",
+      "measures": 63,
+      "notes": 4522,
+      "durationSeconds": 236.2,
+      "source": "PDMX / ScoreBase",
+      "sourceUrl": "https://scorebase.org/scores/120971",
+      "datasetUrl": "https://github.com/pnlong/PDMX",
+      "sourceFile": "sources/vivaldi-winter-pdmx.mid",
+      "sourceSha256": "91DC88BFD94F0D0873B477683AD8106A3E715F2FB77E13C7F22848722A2293C6",
+      "sha256": "D1E374FE850F98C56F864CF447D2992F1E38057C5A5414B1E6397F58A491D7EA",
+      "license": "Public-domain composition; transcription from the PDMX public-domain MusicXML dataset (ScoreBase). PDMX attribution: Long, Novack, Berg-Kirkpatrick and McAuley, 2024.",
+      "licenseUrl": "https://github.com/pnlong/PDMX",
+      "preparation": "Downloaded the complete Winter concerto MIDI; clipped to the first movement at 63 bars / 120960 ticks; removed movements II-III; cleaned track names.",
+      "preparedAt": "2026-12-05"
+    },
+    {
+      "file": "ruslan.mid",
+      "title": "Ruslan and Lyudmila - Overture",
+      "composer": "Mikhail Glinka",
+      "work": "Ruslan and Lyudmila",
+      "movement": "Overture (complete)",
+      "measures": 402,
+      "notes": 3236,
+      "durationSeconds": 344.8,
+      "source": "PDMX / ScoreBase",
+      "sourceUrl": "https://scorebase.org/scores/35871",
+      "datasetUrl": "https://github.com/pnlong/PDMX",
+      "sourceFile": "sources/glinka-ruslan-pdmx.mxl",
+      "sourceSha256": "2B29AB15DB81BE84EA5EB1275C8B8969A7C0FBC160378666EF72269FAA1F0237",
+      "sha256": "2AC8F4A070060F067773ADC0EE6D419111B95850983DF1ACD5FB1643BB6024C5",
+      "license": "Public-domain composition; transcription from the PDMX public-domain MusicXML dataset (ScoreBase). PDMX attribution: Long, Novack, Berg-Kirkpatrick and McAuley, 2024. ScoreBase metadata CC BY 4.0.",
+      "licenseUrl": "https://github.com/pnlong/PDMX",
+      "preparation": "Downloaded the complete MusicXML (MXL); rendered to MIDI with music21; kept all 402 measures and 17 parts; cleaned track names.",
+      "notes": "The ScoreBase/MuseScore upload is tagged incomplete by its uploader, but contains all 402 measures and 17 parts. Proofread against the public-domain IMSLP full score before release-critical use.",
+      "preparedAt": "2026-12-05"
+    }
+  ]
+}
